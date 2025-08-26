@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marcos Conect</title>
+  <style>
+    body {
+      background-color: black;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .Logo-menor {
+      color: aliceblue;
+      margin: 3%;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .Logo-central {
+      position: absolute;
+      top: 60%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: rgb(245, 240, 240);
+      letter-spacing: 10px;
+      font-family: serif ;
+      text-align: center;
+      z-index: 1;
+    }
+
+    .Logo-central h1 {
+      font-size: 64px;
+      margin: 0;
+      
+    }
+
+    .Imagem-central {
+      max-width: 90vw;
+      height: 700px;
+      
+      object-fit: contain;
+      z-index: -1;
+      position: relative;
+      display: block;
+      margin: -40px auto 0 auto;
+
+      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 10%);
+      mask-image: linear-gradient(to top, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 60%);
+      -webkit-mask-size: 100% 100%;
+      mask-size: 100% 100%;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+    }
+     
+    .barras {
+      position: absolute;
+      top: 10%;
+      left: 50%;
+      transform: translate(1200%, -100%);
+      max-width: 90vw;
+      height: 70px;
+    }
+    
+    .luz {
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        opacity: 0.5;
+    }
+    
+    .botao-personalizado {
+            background-color: #111010; 
+            color: rgb(238, 206, 22);
+            padding: 12px 25px;
+            border-color: rgb(255, 217, 0);
+            border-radius: 5px; 
+            cursor: pointer; 
+            font-size: 30px;
+            transition-duration: 2ms;
+            transform: translate(470%, -100%);
+        }
+
+        .botao-personalizado:hover {
+            background-color: #f0e68c6e;
+        }
+
+  </style>
+</head>
+<body>
+  <div class="Logo-menor">
+    <h2>@MarcosD’Orooficial</h2>
+  </div>
+
+  <div class="Logo-central">
+    <h1>Marcos D’Oro</h1>
+  </div>
+
+  <img
+    class="Imagem-central"
+    src="logo-m-dourado-com-fundo-preto_853558-81.avif"
+    alt="Logo central"
+  />
+
+    <img class="barras"
+    src="pngtree-menu-vector-icon-png-image_963342.jpg"
+    />
+
+    <img class="luz"
+    src="Efeito_de_Luz_PNG_Transparente_Sem_Fundo.png">
+
+    <button
+     class="botao-personalizado">
+    <p><a href="file:///C:/Users/47820715820/Downloads/index/index2.html">Veja mais </a></p>
+    </button>
+
+
+    
+    
+
+</body>
+</html>
